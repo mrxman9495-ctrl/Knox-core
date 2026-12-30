@@ -1,0 +1,6 @@
+{
+  "name": "Knox Core",
+  "description": "Game Space Launcher, real-time floating HUD overlay, crosshair, sensitivity curves, audio EQ, and voice studio for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
